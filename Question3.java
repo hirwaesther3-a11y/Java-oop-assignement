@@ -45,3 +45,12 @@ If the setter for name is removed, the name can only be assigned when
 the Student object is created. It cannot be changed afterward through
 a setter. This makes the name read-only from outside the class.
 */
+// Encapsulation is an OOP concept that involves combining data (fields)
+// and methods into a single class while restricting direct access to
+// the data using access modifiers such as private.
+//
+// Two benefits of encapsulation:
+// 1. Data protection: It prevents unauthorized direct access or changes
+//    to an object's data.
+// 2. Data control: It allows data to be accessed or modified safely
+//    through methods such as getters and setters.
