@@ -54,4 +54,15 @@ public class Question2 {
         third.scale(2, 3);
         System.out.println("Third rectangle area after scaling: " + third.area());
     }
-}
+}// A constructor is a special member of a class that is used to
+// initialize an object when it is created.
+//
+// Two differences between a constructor and an ordinary method:
+//
+// 1. A constructor has the same name as the class, while an ordinary
+//    method can have any valid name.
+//
+// 2. A constructor does not have a return type, not even void,
+//    while an ordinary method must have a return type such as
+//    void, int, or double.
+
